@@ -1,2 +1,5 @@
 "# My Project" 
 "This is a practice project for learning Git workflow" 
+"" 
+"## Project Status" 
+"Active development" 
