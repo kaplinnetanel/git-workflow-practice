@@ -2,3 +2,4 @@
 "# Tasks" 
 "Practice Pull Request" 
 "Master confict resolution" 
+"- Review code daily" 
